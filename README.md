@@ -1,7 +1,7 @@
 # Sistema de Contas Bancárias em JavaScript (OOP)
 
 Exercício de prática de Programação Orientada a Objetos em JavaScript, simulando contas bancárias com diferentes tipos de contas.
-2.
+
 ## Conceitos aplicados
 
 - Herança (`extends` e `super()`)  
