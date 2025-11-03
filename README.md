@@ -13,15 +13,3 @@ Exercício de prática de Programação Orientada a Objetos em JavaScript, simul
 
 - `conta.js` → implementação das classes  
 - `test.js` → exemplos de uso/testes  
-
-## Como usar
-
-1. Clone o repositório:
-```bash
-git clone https://github.com/SEU-USUARIO/oop-javascript-conta-bancaria.git
-
-2. Entrar na pasta do projeto:
- cd oop-javascript-conta-bancaria
-
-3. Rodar o teste principal usando Node.js:
-node test.js
